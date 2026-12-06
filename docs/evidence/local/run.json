@@ -3,7 +3,7 @@
   "url": "inline local browser document; no hosted navigation",
   "browser": "Chromium 144.0.7559.96",
   "date": "2026-12-06",
-  "commit": "23d54184813a67c76f84b843c604b72888516e59",
+  "commit": "3cd2fba73b138bf6ee36fcc3663bc81833f47769",
   "passed": 19,
   "total": 19,
   "results": [

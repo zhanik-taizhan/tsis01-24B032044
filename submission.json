@@ -1,11 +1,11 @@
 {
-  "student_id": "",
-  "full_name": "",
-  "group": "",
-  "site_url": "https://",
-  "repo_url": "https://github.com/",
+  "student_id": "24B032044",
+  "full_name": "Taizhan Zhantemir",
+  "group": "Tue, 13 - 16",
+  "site_url": "",
+  "repo_url": "",
   "release_tag": "v1.0",
-  "vibe_platform": "",
+  "vibe_platform": "ChatGPT",
   "vibe_project_url": "",
   "languages": [
     "kk",
@@ -13,5 +13,8 @@
     "en"
   ],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "Working draft: personal facts, public repository, InfinityFree deployment, independent manual tests, complete AI exchanges and supervision evidence remain to be verified.",
+    "Static website; inquiry tool only prepares text locally and does not send messages."
+  ]
 }

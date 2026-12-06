@@ -1,0 +1,20 @@
+T-01 PASS All eight unique sections and one H1 present.
+T-02 PASS kk: labels, title, description, html lang and all bound text match dictionary.
+T-03 PASS ru: labels, title, description, html lang and all bound text match dictionary.
+T-04 PASS en: labels, title, description, html lang and all bound text match dictionary.
+T-05 PASS KBTU and two labeled education fields present; factual confirmation is a separate manual gate.
+T-06 PASS Three project cards and populated subjects / activities.
+T-07 PASS Future plans visible.
+T-08 PASS 375 px; all three languages fit, no horizontal overflow.
+T-09 PASS Every internal anchor resolves; Projects navigation works.
+T-10 PASS HTTPS GitHub contact URL, local-only notice, no password inputs; external reachability pending.
+T-11 PASS Local preview displayed with explicit not-sent feedback.
+T-12 PASS RU validation and aria-invalid correctly mark both errors.
+T-13 PASS Clear resets fields and preview.
+T-14 PASS Untrusted HTML rendered as text; no network requests during draft.
+T-15 PASS Keyboard skip link, focus target and form labels; no missing image alt.
+T-16 PASS KK preference write/read verified using explicit storage test double.
+T-17 PASS Language switching works with storage disabled.
+T-18 PASS Editing invalidates previous preview.
+T-19 PASS No browser JS errors or insecure assets; UTF-8 and viewport present.
+19 / 19 PASS

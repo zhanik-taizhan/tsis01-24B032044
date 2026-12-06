@@ -1,0 +1,20 @@
+T-01 PASS All eight unique sections and one H1 present.
+T-02 FAIL Localized title not updated
+T-03 FAIL Localized title not updated
+T-04 FAIL 
+T-05 PASS KBTU and two labeled education fields present; factual confirmation is a separate manual gate.
+T-06 PASS Three project cards and populated subjects / activities.
+T-07 PASS Future plans visible.
+T-08 PASS 375 px; all three languages fit, no horizontal overflow.
+T-09 PASS Every internal anchor resolves; Projects navigation works.
+T-10 PASS HTTPS GitHub contact URL, local-only notice, no password inputs; external reachability pending.
+T-11 PASS Local preview displayed with explicit not-sent feedback.
+T-12 FAIL 
+T-13 PASS Clear resets fields and preview.
+T-14 PASS Untrusted HTML rendered as text; no network requests during draft.
+T-15 FAIL 
+T-16 FAIL Language preference not saved
+T-17 PASS Language switching works with storage disabled.
+T-18 FAIL Stale draft remains after editing
+T-19 PASS No browser JS errors or insecure assets; UTF-8 and viewport present.
+12 / 19 PASS

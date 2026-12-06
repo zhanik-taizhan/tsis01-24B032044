@@ -1,4 +1,4 @@
-URL: https://
-Commit: v1.0
-Test credentials: see submission form / not required
-Known limitations:
+URL: PENDING actual InfinityFree HTTPS URL
+Commit: v1.0 (not tagged yet)
+Test credentials: not required
+Known limitations: local inquiry draft only; no backend; deployment and independent manual checks pending.

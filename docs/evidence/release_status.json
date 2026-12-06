@@ -1,5 +1,5 @@
 {
-  "profile_confirmed": false,
+  "profile_confirmed": true,
   "translations_reviewed": false,
   "public_repo_verified": false,
   "hosted_checks_completed": false,

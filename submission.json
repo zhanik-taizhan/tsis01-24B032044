@@ -14,7 +14,7 @@
   ],
   "has_auth": false,
   "known_limitations": [
-    "Working draft: personal facts, public repository, InfinityFree deployment, independent manual tests, complete AI exchanges and supervision evidence remain to be verified.",
+    "Working draft: translation review, public repository verification, InfinityFree deployment, independent manual tests, complete AI exchanges and supervision evidence remain outstanding.",
     "Static website; inquiry tool only prepares text locally and does not send messages."
   ]
 }

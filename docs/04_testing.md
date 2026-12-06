@@ -15,6 +15,6 @@
 No login, database, API keys, third-party runtime dependencies, remote resources or real submissions. Message text is bounded and inserted through textContent. Topics are allow-listed. Markup input remains text and generates no network request (T-14). Language state handles unavailable storage (T-17). Only local preference is stored. No credentials or private information should be committed; source history is a backup, not a substitute for reviewing it. HTTPS and external link reachability require hosted verification.
 
 ## Required remaining manual tests (not yet executed)
-1. Student: verify major, high school, project claims and translations in KK/RU/EN.
+1. Student: major, high school and personal achievement supplied and publication consent given; review the final claims and translations in KK/RU/EN.
 2. Independent person: on desktop and mobile, try switching all languages, navigating, opening the GitHub profile, empty and valid form, clearing and keyboard navigation. Record actual date, device/browser, steps, results and feedback; avoid personal data.
 3. Hosted: run the browser checks against the actual InfinityFree HTTPS URL, verify every local asset, external link and three languages on both screen sizes. Test another browser/device manually. Record real defects, fixes and retests. Do not mark as passed before performing them.

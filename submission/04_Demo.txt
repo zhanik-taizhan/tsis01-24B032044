@@ -1,4 +1,5 @@
-URL: PENDING actual InfinityFree HTTPS URL
-Commit: v1.0 (not tagged yet)
+URL: https://taizhan-zhantemir.gt.tc/
+Commit: v1.0
 Test credentials: not required
-Known limitations: local inquiry draft only; no backend; deployment and independent manual checks pending.
+Known limitations: Static inquiry preview; no backend, login or message delivery.; No intermediate teacher supervision checkpoints occurred.; Broader browser compatibility not independently verified.; Static review identified two minor accessibility improvements and controller duplication; proposed changes deferred to preserve tested source.; Production security headers, full accessibility audit and additional proposed tests not verified.
+Hosted tests: 19/19 on 2026-12-06; tested source commit be50333a2ddc76607dd5eba421cdc527f5cf8ead.

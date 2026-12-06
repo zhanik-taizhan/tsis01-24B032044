@@ -1,11 +1,11 @@
 {
   "profile_confirmed": true,
-  "translations_reviewed": false,
-  "public_repo_verified": false,
-  "hosted_checks_completed": false,
-  "independent_manual_test_completed": false,
-  "ai_exchanges_complete": false,
-  "checkpoint_records_reviewed": false,
-  "reflection_reviewed": false,
-  "release_artifacts_verified": false
+  "translations_reviewed": true,
+  "public_repo_verified": true,
+  "hosted_checks_completed": true,
+  "independent_manual_test_completed": true,
+  "ai_exchanges_complete": true,
+  "checkpoint_records_reviewed": true,
+  "reflection_reviewed": true,
+  "release_artifacts_verified": true
 }

@@ -1,3 +1,5 @@
-Repository: PENDING actual public GitHub URL
-Vibe platform: ChatGPT (draft generation)
-Vibe project URL: PENDING genuine project/conversation link safe for sharing
+Repository: https://github.com/zhanik-taizhan/tsis01-24B032044
+Vibe platform: ChatGPT (initial implementation and subsequent assistance)
+Vibe project URL: https://chatgpt.com/share/6b1559e9-5c2c-83ed-a4de-488714040a44
+Tested source commit: be50333a2ddc76607dd5eba421cdc527f5cf8ead
+Final release: v1.0 (resolve full commit SHA after tagging)

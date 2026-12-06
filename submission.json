@@ -2,11 +2,11 @@
   "student_id": "24B032044",
   "full_name": "Taizhan Zhantemir",
   "group": "Tue, 13 - 16",
-  "site_url": "",
-  "repo_url": "",
+  "site_url": "https://taizhan-zhantemir.gt.tc/",
+  "repo_url": "https://github.com/zhanik-taizhan/tsis01-24B032044",
   "release_tag": "v1.0",
   "vibe_platform": "ChatGPT",
-  "vibe_project_url": "",
+  "vibe_project_url": "https://chatgpt.com/share/6b1559e9-5c2c-83ed-a4de-488714040a44",
   "languages": [
     "kk",
     "ru",
@@ -14,7 +14,10 @@
   ],
   "has_auth": false,
   "known_limitations": [
-    "Working draft: translation review, public repository verification, InfinityFree deployment, independent manual tests, complete AI exchanges and supervision evidence remain outstanding.",
-    "Static website; inquiry tool only prepares text locally and does not send messages."
+    "Static inquiry preview; no backend, login or message delivery.",
+    "No intermediate teacher supervision checkpoints occurred.",
+    "Broader browser compatibility not independently verified.",
+    "Static review identified two minor accessibility improvements and controller duplication; proposed changes deferred to preserve tested source.",
+    "Production security headers, full accessibility audit and additional proposed tests not verified."
   ]
 }

@@ -1,8 +1,15 @@
 # T8 — Deployment and launch
-## Status
-NOT DEPLOYED in this draft. InfinityFree is mandatory, and the public URL must use HTTPS. GitHub Pages or Bolt Hosting alone is not an acceptable substitute. No URL, launch date, public commit or teacher approval is claimed.
-## Procedure
-1. Create a free InfinityFree account/subdomain; use the official client area. Never share passwords, FTP credentials or account screenshots that reveal secrets.
-2. Open hosting account → File Manager → htdocs. Upload only the four current files from src/ (index.html, style.css, content.js, app.js) directly into htdocs. Remove an unused default landing page only if it conflicts; do not upload repository or documentation files.
-3. Enable/verify HTTPS with the actual subdomain; check the address in a private window and on a phone. Run `python scripts/check_site.py https://ACTUAL-DOMAIN/` and retain the hosted results and screenshots. Test the GitHub link and all three language controls manually. Record date and host limitations.
-4. Confirm public repo name tsis01-24B032044, complete submission.json, actual vibe project URL, and all required evidence. Rebuild the PDF/AI PDF/presentation from working sources. Commit release evidence. Create and push v1.0, then use `git rev-parse v1.0` for the 40-character SHA in MS Forms. The tag identifies the whole submission; the tested code commit is separately recorded in test output. Do not embed a self-referential SHA in a file committed at that SHA.
+## Actual launch — 2026-12-06
+- Hosting: InfinityFree free subdomain, uploaded through File Manager into htdocs.
+- Public HTTPS website: https://taizhan-zhantemir.gt.tc/
+- Source repository: https://github.com/zhanik-taizhan/tsis01-24B032044
+- Tested source commit: be50333a2ddc76607dd5eba421cdc527f5cf8ead
+- Four website files: index.html, style.css, content.js, app.js.
+- Evidence: student-provided browser screenshot (`evidence/hosted/published-site.png`), actual hosted run (`evidence/hosted/run.json`), and independent user test (`evidence/independent-test.md`). The student supplied screenshots confirming upload and a successful Git push of main after switching GitHub credentials. Anonymous repository access has not been independently verified by the assistant.
+## Verification and limitations
+The hosted browser run returned 19/19 PASS on Chromium on 6 December. The peer reported no errors in the three languages, navigation, form and mobile layout. The form prepares a local draft and does not send or reserve anything; there is no login or test credential. The student confirmed external GitHub link reachability; cross-browser compatibility beyond the observed tests is not fully established. InfinityFree is a free host, not a guaranteed-availability service.
+## Final release procedure
+The six AI exchanges are documented. Review the decisions and reflection, verify anonymous repository and contact-link access, rebuild the submission artifacts from source, and commit them. Create and push tag v1.0 only after reviewing the release. Use `git rev-parse v1.0` to obtain the exact 40-character commit SHA for mandatory MS Forms. The tested source commit above is not the future release commit; documentation-only updates do not change the deployed source. No password or hosting credential is included.
+
+## Student release verification
+The student confirmed anonymous repository and shared AI conversation access, live HTTPS site and contact-link access, profile and translation review, AI decisions, reflection and review of repository contents/history. These are student confirmations, not additional automated test executions.

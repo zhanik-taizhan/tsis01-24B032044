@@ -1,1 +1,32 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,Visitor can switch KK/RU/EN and page language and metadata update,high,1
+FR-02,FR,,"Visitor can read an introduction and education including KBTU, major and previous school",high,1
+FR-03,FR,,"Visitor can read selected subjects, activities and skills projects",high,1
+FR-04,FR,,Visitor can read future study and career plans,high,1
+FR-05,FR,,Visitor can navigate all eight sections via internal links,high,1
+FR-06,FR,,Visitor can access a professional GitHub contact route and privacy statement,high,1
+FR-07,FR,,Visitor can prepare a local inquiry draft using a topic and message,high,2
+FR-08,FR,,Visitor receives localized validation feedback and can clear the draft,high,2
+NFR-01,NFR,,Responsive at 375 px with no horizontal scrolling,high,1
+NFR-02,NFR,,"Semantic structure, keyboard navigation, visible focus and accessible labels",high,1
+NFR-03,NFR,,"No private data, authentication, remote tracking or secret keys in site",high,1
+NFR-04,NFR,,All public hosting and external links use HTTPS,high,1
+NFR-05,NFR,,No external runtime dependencies; lightweight static assets,high,2
+NFR-06,NFR,,"Separate language content, presentation and behavior; documented commands",high,2
+NFR-07,NFR,,Graceful handling of unavailable browser storage and invalid input,high,2
+US-01,US,FR-01,As a multilingual visitor I want to choose my preferred language,high,1
+AC-01,AC,US-01,"Given the homepage, When I choose KK, RU or EN, Then all essential content and metadata use that language.",high,1
+US-02,US,FR-02,As an instructor I want to understand the student’s educational background,high,1
+AC-02,AC,US-02,"Given the homepage, When I read Education, Then KBTU, confirmed major and previous school are described or explicitly withheld for privacy.",high,1
+US-03,US,FR-03,As a collaborator I want to see learning and activities,high,1
+AC-03,AC,US-03,"Given the portfolio, When I read Subjects, Activities and Projects, Then the three sections show truthful selected learning work.",high,1
+US-04,US,FR-04,As a visitor I want to understand future goals,high,1
+AC-04,AC,US-04,"Given the portfolio, When I navigate to Plans, Then study and career goals are visible.",high,1
+US-05,US,FR-05,As a mobile visitor I want usable navigation,high,1
+AC-05,AC,US-05,"Given a 375 px viewport, When I use navigation, Then every section is reachable without horizontal scrolling.",high,1
+US-06,US,FR-06,As a privacy-conscious visitor I want a safe contact option,high,1
+AC-06,AC,US-06,"Given Contact and Privacy, When I inspect the link and statement, Then an HTTPS professional link is available and unnecessary personal data is not requested.",high,1
+US-07,US,FR-07,As a visitor I want to prepare an inquiry,high,2
+AC-07,AC,US-07,"Given a valid topic and message, When I prepare a draft, Then a local preview is displayed without any network submission.",high,2
+US-08,US,FR-08,As a visitor I want understandable errors and control,high,2
+AC-08,AC,US-08,"Given an empty or invalid message, When I submit or clear, Then localized feedback is shown and clearing removes the draft.",high,2

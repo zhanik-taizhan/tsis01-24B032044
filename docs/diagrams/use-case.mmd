@@ -1,0 +1,12 @@
+sequenceDiagram
+ actor Visitor
+ participant Page as Portfolio page
+ participant Store as Browser storage
+ Visitor->>Page: Open site
+ Page->>Store: Read language preference
+ Page-->>Visitor: Render sections
+ Visitor->>Page: Select KK/RU/EN
+ Page->>Store: Save preference (if available)
+ Page-->>Visitor: Update text, title and html lang
+ Visitor->>Page: Navigate or prepare inquiry
+ Page-->>Visitor: Show section or local validation/preview

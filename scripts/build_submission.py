@@ -60,14 +60,18 @@ for i in range(1,4):
  path=next(D.glob(f'{i:02}_*.md'));report+=md(path);report.append(PageBreak())
 report += [P('Editable design models','H')]
 for name in ['sitemap','wireframe-desktop','wireframe-mobile','use-case','components']:
- path=D/'diagrams'/f'{name}.mmd';report += [P(name.replace('-',' ').title(),'H2x'),P(path.read_text(encoding='utf-8'),'CodeX'),Spacer(1,5)]
+ path=D/'diagrams'/f'{name}.mmd';report += [P(name.replace('-',' ').title(),'H2x'),photo(D/'diagrams'/f'{name}.png',maxh=265),P('Editable source: docs/diagrams/'+name+'.mmd','Smallx'),Spacer(1,9)]
 report.append(PageBreak());report += [P('Requirements and acceptance criteria','H')]
 rows=list(csv.reader((D/'requirements.csv').open(encoding='utf-8')));report.append(table([['ID','Type','Parent','Text','Priority','Iter.']]+rows[1:],[44,30,48,280,47,41]));report.append(PageBreak());report+=md(D/'04_testing.md');report.append(PageBreak());report += [P('Executed test traceability','H')]
 rows=list(csv.DictReader((D/'tests.csv').open(encoding='utf-8')));report.append(table([['Test / AC','Category','Expected','Actual / result','Evidence']]+[[r['test_id']+' / '+r['ac_id'],r['category'],r['expected'],r['actual']+' / '+r['result'],r['evidence']] for r in rows],[65,57,108,150,110]));report.append(PageBreak())
 report += [P('Browser evidence','H'),P('Local Chromium screenshots, not hosted screenshots. Full evidence is in docs/evidence/local/.')]
 for label,path in [('Desktop / English',D/'evidence/local/desktop-en.png'),('Mobile / Kazakh',D/'evidence/local/mobile-kk.png'),('Russian form validation',D/'evidence/local/T-12.png')]:
  if path.exists():
-  report += [P(label,'H2x'),photo(path,maxh=300),Spacer(1,8)]
+  # Crop the top viewport for readability; retain original full-page screenshot in evidence.
+  if 'desktop-' in path.name or 'mobile-' in path.name:
+   im=PILImage.open(path);height=900 if 'desktop-' in path.name else 812;im=im.crop((0,0,im.width,min(height,im.height)));from io import BytesIO;buf=BytesIO();im.save(buf,format='PNG');buf.seek(0);w,h=im.size;sc=min(490/w,300/h);shot=Image(buf,width=w*sc,height=h*sc)
+  else: shot=photo(path,maxh=300)
+  report += [P(label,'H2x'),shot,Spacer(1,8)]
 if (D/'evidence/hosted/run.json').exists():
  report += [P('Hosted test evidence','H2x'),P((D/'evidence/hosted/run.json').read_text(encoding='utf-8')[:1500],'Smallx')]
 report.append(PageBreak())
@@ -103,7 +107,7 @@ sl=slide('Scope and requirements','A small portfolio for instructors, classmates
 sl=slide('Architecture and design','Static source files, no runtime packages or backend.');bullets(sl,['index.html — semantic section structure','style.css — responsive, keyboard-friendly visual system','content.js — separate KK, RU and EN dictionaries','app.js — language state, validation and local draft','Editable Mermaid models and documented trade-offs'])
 sl=slide('Three-language experience','Actual local browser preview — not deployment evidence.');cropped(sl,D/'evidence/local/desktop-en.png',.75,2.55,7.8,4.15);cropped(sl,D/'evidence/local/mobile-kk.png',9.1,2.55,2.9,4.15)
 sl=slide('Testing and corrections','Local Chromium harness; public HTTPS testing is separate.');bullets(sl,['First prototype: 12/19 checks passed','Corrected draft: 19/19 checks passed','Metadata, language preference, validation and stale draft fixed','One initial focus check needed a corrected test setup'])
-sl=slide('Privacy and AI review','Evidence-led decisions, not automatic acceptance.');bullets(sl,['No external assets, remote scripts or secret keys','Message preview uses textContent and never sends data','AI review: accepted, corrected and rejected decisions recorded','Six real AI exchanges and independent manual check require evidence'])
+sl=slide('Privacy and AI review','Evidence-led decisions, not automatic acceptance.');bullets(sl,['No external assets, remote scripts or secret keys','Message preview uses textContent and never sends data','AI review: accepted, corrected and rejected decisions recorded','Six AI exchanges and independent manual testing: '+('recorded' if gates['ai_exchanges_complete'] and gates['independent_manual_test_completed'] else 'evidence pending')])
 sl=slide('Launch and release','InfinityFree HTTPS and public GitHub repository.');bullets(sl,[('Website: '+meta['site_url']) if meta['site_url'] else 'Website: actual InfinityFree address pending','Release tag v1.0; full SHA entered in MS Forms','Complete submission.json and all five deliverables','Verify live site and manual tests before submitting'])
 sl=slide('Reflection and next steps','Engineering evidence matters as much as visual appearance.');bullets(sl,['Review personal claims and translations before publishing','Keep first output, test results and decisions traceable','Test all three languages on desktop and mobile','Document only real teacher feedback and manual testing'])
 prs.save(str(S/'05_presentation.pptx'))
